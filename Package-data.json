@@ -1,0 +1,22 @@
+{
+  "name": "@kudoai/chatgpt.js",
+  "author": "KudoAI & contributors",
+  "license": "MIT",
+  "copyrightYear": "2023–2026",
+  "cmdFormat": "chatgpt [options|commands]",
+  "urls": {
+    "config": "https://gitlab.com/KudoAI/chatgpt-js/-/blob/main/.chatgpt.config.mjs",
+    "docs": {
+      "license": "https://gitlab.com/KudoAI/chatgpt-js/-/blob/main/docs/LICENSE.md",
+      "readme": "https://gitlab.com/KudoAI/chatgpt-js",
+      "root": "https://gitlab.com/KudoAI/chatgpt-js/-/blob/main/docs"
+    },
+    "github": "https://gitlab.com/KudoAI/chatgpt-js",
+    "staticdelivr": "https://cdn.staticdelivr.com/gl/KudoAI/chatgpt-js",
+    "npm": "https://www.npmjs.com/package/@kudoai/chatgpt.js",
+    "src": "https://gitlab.com/KudoAI/chatgpt-js/-/blob/main/src"
+  },
+  "commitHashes": {
+    "locales": "c239346"
+  }
+}
